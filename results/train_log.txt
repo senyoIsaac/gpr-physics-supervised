@@ -1,0 +1,73 @@
+=== run 2026-11-28 10:25 quick=False
+[supA] step 0 loss 0.03994 (1s)
+[supA] step 100 loss 0.00377 (70s)
+[supA] step 200 loss 0.00364 (140s)
+[supA] step 300 loss 0.00469 (211s)
+[supA] step 400 loss 0.00141 (280s)
+[supA] step 500 loss 0.00064 (347s)
+[supA] step 600 loss 0.00038 (415s)
+[supA] step 700 loss 0.00046 (481s)
+[supA] step 800 loss 0.00051 (548s)
+[supA] step 900 loss 0.00016 (615s)
+[supA] step 1000 loss 0.00008 (684s)
+[supA] step 1100 loss 0.00007 (751s)
+[supA] step 1200 loss 0.00007 (819s)
+[supA] step 1300 loss 0.00006 (886s)
+[supA] step 1400 loss 0.00009 (954s)
+[supA] step 1499 loss 0.00005 (1023s)
+[oracleB] step 0 loss 0.02765 (1s)
+[oracleB] step 100 loss 0.00450 (67s)
+[oracleB] step 200 loss 0.00423 (134s)
+[oracleB] step 300 loss 0.00323 (198s)
+[oracleB] step 400 loss 0.00059 (264s)
+[oracleB] step 500 loss 0.00049 (331s)
+[oracleB] step 600 loss 0.00047 (397s)
+[oracleB] step 700 loss 0.00056 (466s)
+[oracleB] step 800 loss 0.00050 (537s)
+[oracleB] step 900 loss 0.00017 (611s)
+[oracleB] step 1000 loss 0.00012 (683s)
+[oracleB] step 1100 loss 0.00011 (753s)
+[oracleB] step 1200 loss 0.00009 (824s)
+[oracleB] step 1300 loss 0.00009 (898s)
+[oracleB] step 1400 loss 0.00009 (967s)
+[oracleB] step 1499 loss 0.00007 (1037s)
+[cores] step 0 replay 0.0001 core 0.0288 (1s)
+[cores] step 100 replay 0.0002 core 0.0000 (58s)
+[cores] step 200 replay 0.0001 core 0.0000 (117s)
+[cores] step 300 replay 0.0003 core 0.0000 (174s)
+[cores] step 400 replay 0.0001 core 0.0000 (230s)
+[cores] step 500 replay 0.0001 core 0.0000 (284s)
+[cores] step 599 replay 0.0001 core 0.0000 (337s)
+[phys] step 0 replay 0.0001 phys 0.3024 (1s)
+[phys] step 100 replay 0.0018 phys 0.2032 (70s)
+[phys] step 200 replay 0.0004 phys 0.1879 (140s)
+[phys] step 300 replay 0.0006 phys 0.1783 (210s)
+[phys] step 400 replay 0.0002 phys 0.1765 (281s)
+[phys] step 500 replay 0.0003 phys 0.1713 (353s)
+[phys] step 599 replay 0.0004 phys 0.1673 (424s)
+[phys+cores] step 0 replay 0.0001 phys 0.3024 core 0.0288 (1s)
+[phys+cores] step 100 replay 0.0018 phys 0.2070 core 0.0010 (92s)
+[phys+cores] step 200 replay 0.0004 phys 0.1922 core 0.0004 (185s)
+[phys+cores] step 300 replay 0.0008 phys 0.1820 core 0.0003 (276s)
+[phys+cores] step 400 replay 0.0003 phys 0.1756 core 0.0003 (369s)
+[phys+cores] step 500 replay 0.0005 phys 0.1718 core 0.0003 (460s)
+[phys+cores] step 599 replay 0.0004 phys 0.1676 core 0.0002 (553s)
+core-calibrated base permittivity: 11.08
+
+--- Site A test (300 B-scans x 64 traces)
+Conventional picking                     h1_mae_mm=9.0  h2_mae_mm=13.8  e1_mape_pct=1.3
+Supervised (Site A only)                 h1_mae_mm=1.9  h2_mae_mm=4.2  e1_mape_pct=1.0  e2_mape_pct=1.3  e3_mape_pct=1.8
+Supervised + 20 cores                    h1_mae_mm=2.1  h2_mae_mm=5.5  e1_mape_pct=1.3  e2_mape_pct=1.6  e3_mape_pct=2.3
+Physics-supervised                       h1_mae_mm=5.3  h2_mae_mm=11.5  e1_mape_pct=2.9  e2_mape_pct=3.7  e3_mape_pct=4.0
+Physics-supervised + 20 cores            h1_mae_mm=5.0  h2_mae_mm=11.5  e1_mape_pct=2.8  e2_mape_pct=3.4  e3_mape_pct=4.0
+Oracle (2000 labelled Site B scans)      h1_mae_mm=40.1  h2_mae_mm=96.4  e1_mape_pct=26.1  e2_mape_pct=31.0  e3_mape_pct=17.5
+
+--- Site B test (300 B-scans x 64 traces)
+Conventional picking                     h1_mae_mm=6.9  h2_mae_mm=64.8  e1_mape_pct=2.4
+Conventional picking + 20 cores          h1_mae_mm=6.9  h2_mae_mm=29.7  e1_mape_pct=2.4
+Supervised (Site A only)                 h1_mae_mm=32.4  h2_mae_mm=69.2  e1_mape_pct=5.4  e2_mape_pct=14.3  e3_mape_pct=33.4
+Supervised + 20 cores                    h1_mae_mm=8.2  h2_mae_mm=18.8  e1_mape_pct=3.4  e2_mape_pct=4.2  e3_mape_pct=6.5
+Physics-supervised                       h1_mae_mm=2.3  h2_mae_mm=9.1  e1_mape_pct=2.3  e2_mape_pct=4.9  e3_mape_pct=9.2
+Physics-supervised + 20 cores            h1_mae_mm=2.2  h2_mae_mm=7.8  e1_mape_pct=2.0  e2_mape_pct=3.8  e3_mape_pct=7.5
+Oracle (2000 labelled Site B scans)      h1_mae_mm=2.1  h2_mae_mm=4.6  e1_mape_pct=1.2  e2_mape_pct=1.7  e3_mape_pct=2.5
+done

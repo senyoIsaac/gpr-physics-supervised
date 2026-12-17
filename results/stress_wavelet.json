@@ -1,0 +1,14 @@
+{
+  "Supervised (Site A only)": {
+    "h1_mae_mm": 49.051055908203125,
+    "h2_mae_mm": 93.30618286132812
+  },
+  "Conventional picking": {
+    "h1_mae_mm": 6.724359427129706,
+    "h2_mae_mm": 63.304247047395805
+  },
+  "Physics-supervised (wrong wavelet assumed)": {
+    "h1_mae_mm": 12.47063159942627,
+    "h2_mae_mm": 37.51483917236328
+  }
+}

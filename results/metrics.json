@@ -1,0 +1,102 @@
+{
+  "config": {
+    "n_train_A": 2000,
+    "n_pool_B": 400,
+    "n_test": 300,
+    "sup_steps": 1500,
+    "adapt_steps": 600,
+    "n_core_traces": 20,
+    "quick": false
+  },
+  "results": {
+    "A": {
+      "Conventional picking": {
+        "h1_mae_mm": 9.007654121531665,
+        "h2_mae_mm": 13.817432370139251,
+        "e1_mape_pct": 1.312043804921223
+      },
+      "Supervised (Site A only)": {
+        "h1_mae_mm": 1.9147650003433228,
+        "h2_mae_mm": 4.2009782791137695,
+        "e1_mape_pct": 0.9968141317367554,
+        "e2_mape_pct": 1.3239061832427979,
+        "e3_mape_pct": 1.809696078300476
+      },
+      "Supervised + 20 cores": {
+        "h1_mae_mm": 2.1443891525268555,
+        "h2_mae_mm": 5.470856189727783,
+        "e1_mape_pct": 1.260710597038269,
+        "e2_mape_pct": 1.6251051425933838,
+        "e3_mape_pct": 2.2673861980438232
+      },
+      "Physics-supervised": {
+        "h1_mae_mm": 5.255655288696289,
+        "h2_mae_mm": 11.501502990722656,
+        "e1_mape_pct": 2.896735429763794,
+        "e2_mape_pct": 3.6969900131225586,
+        "e3_mape_pct": 4.024227619171143
+      },
+      "Physics-supervised + 20 cores": {
+        "h1_mae_mm": 5.037672519683838,
+        "h2_mae_mm": 11.532201766967773,
+        "e1_mape_pct": 2.8063230514526367,
+        "e2_mape_pct": 3.407252550125122,
+        "e3_mape_pct": 3.9780542850494385
+      },
+      "Oracle (2000 labelled Site B scans)": {
+        "h1_mae_mm": 40.140708923339844,
+        "h2_mae_mm": 96.42269134521484,
+        "e1_mape_pct": 26.12326431274414,
+        "e2_mape_pct": 30.99564552307129,
+        "e3_mape_pct": 17.4779109954834
+      }
+    },
+    "B": {
+      "Conventional picking": {
+        "h1_mae_mm": 6.913802812780214,
+        "h2_mae_mm": 64.80117213568431,
+        "e1_mape_pct": 2.4081175486097064
+      },
+      "Conventional picking + 20 cores": {
+        "h1_mae_mm": 6.913802812780214,
+        "h2_mae_mm": 29.664403868744508,
+        "e1_mape_pct": 2.4081175486097064
+      },
+      "Supervised (Site A only)": {
+        "h1_mae_mm": 32.36426544189453,
+        "h2_mae_mm": 69.2445297241211,
+        "e1_mape_pct": 5.374772548675537,
+        "e2_mape_pct": 14.348588943481445,
+        "e3_mape_pct": 33.374847412109375
+      },
+      "Supervised + 20 cores": {
+        "h1_mae_mm": 8.237798690795898,
+        "h2_mae_mm": 18.811155319213867,
+        "e1_mape_pct": 3.426518678665161,
+        "e2_mape_pct": 4.1979756355285645,
+        "e3_mape_pct": 6.498639106750488
+      },
+      "Physics-supervised": {
+        "h1_mae_mm": 2.27824068069458,
+        "h2_mae_mm": 9.107463836669922,
+        "e1_mape_pct": 2.285565137863159,
+        "e2_mape_pct": 4.855197906494141,
+        "e3_mape_pct": 9.218428611755371
+      },
+      "Physics-supervised + 20 cores": {
+        "h1_mae_mm": 2.200716018676758,
+        "h2_mae_mm": 7.794812202453613,
+        "e1_mape_pct": 2.025883913040161,
+        "e2_mape_pct": 3.832487106323242,
+        "e3_mape_pct": 7.533782005310059
+      },
+      "Oracle (2000 labelled Site B scans)": {
+        "h1_mae_mm": 2.0806872844696045,
+        "h2_mae_mm": 4.579637050628662,
+        "e1_mape_pct": 1.2398409843444824,
+        "e2_mape_pct": 1.682754397392273,
+        "e3_mape_pct": 2.5100247859954834
+      }
+    }
+  }
+}
